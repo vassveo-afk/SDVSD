@@ -1,0 +1,6 @@
+{
+  "name": "Linens Home – Linge de Maison",
+  "description": "Boutique en ligne marocaine de linge de maison haut de gamme: draps, housses de couette, serviettes et plaids. Paiement à la livraison partout au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
